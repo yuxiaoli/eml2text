@@ -166,3 +166,4 @@ cython_debug/
 /text/
 /eml/
 output.txt
+data/

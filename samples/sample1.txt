@@ -1,0 +1,15 @@
+--- START OF sample1.txt (2023-08-28 09:30:00) ---
+From: alice@example.com
+To: bob@example.com
+Subject: Hello
+Date: Mon, 28 Aug 2023 09:30:00 -0400
+
+Hi Bob,
+
+I just wanted to say hello and see how you're doing. Hope all is well!
+
+Best,
+Alice
+
+--- END OF sample1.txt ---
+
